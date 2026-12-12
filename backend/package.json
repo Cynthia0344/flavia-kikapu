@@ -1,0 +1,11 @@
+{
+  "name": "kikapu-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "cross-env DEMO=true node server.js"
+  },
+  "dependencies": { "express": "^4.19.2" },
+  "devDependencies": { "cross-env": "^7.0.3" }
+}
